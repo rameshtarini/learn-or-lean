@@ -2,7 +2,7 @@
 
 **One line:** Learn or Lean shows a teacher, in two minutes a week, whether students' AI help is building their skills or replacing their thinking.
 
-**Status:** concept prototype on 30 made-up chats. Gemini results Thursday; teacher feedback Friday.
+**Status:** concept prototype on 30 made-up chats. Due to Gemini API constraints, 27 of 30 are labeled.
 
 ## User
 - **Primary:** a middle or high school math teacher with about 120 students across five periods, whose students use an AI tutor for homework. They have about two minutes a week for this.
@@ -60,6 +60,5 @@ We chose to flag fewer students, more accurately, over catching every student wh
 - **A weekly note for families,** since districts answer to parents.
 - **Moonshot:** close the loop. When a student starts leaning on answers, the tutor itself asks them to explain their thinking first, and the teacher sees whether it worked.
 
-## Results (fill in Thursday and Friday)
-- Gemini matched my labels on [__] of 30 chats. Most common mix-up: [__].
-- A teacher I know said: [__].
+## Results
+Due to Gemini API constraints, I could only label 27 of 30 chats. On those 27, Gemini matched my labels on what the student wanted in 27 and on what they struggled with in 26. The one miss is chat c18, a mixed chat where a student asked for the answer and then worked it out himself.
