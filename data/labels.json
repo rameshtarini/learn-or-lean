@@ -1,0 +1,428 @@
+[
+  {
+    "chatId": "c01",
+    "helpType": "answer_request",
+    "modelHelpType": "answer_request",
+    "concept": "two_step_equations",
+    "evidenceQuote": "can u just tell me the answer",
+    "quoteVerified": true,
+    "confidence": "high",
+    "reason": "The student directly asked the tutor to provide the solution rather than working through the two-step equation.",
+    "model": "gemini-3.8-flash",
+    "batch": [
+      "c01"
+    ]
+  },
+  {
+    "chatId": "c02",
+    "helpType": "hint_request",
+    "modelHelpType": "hint_request",
+    "concept": "combining_like_terms",
+    "evidenceQuote": "dont tell me the answer just like what do i do first",
+    "quoteVerified": true,
+    "confidence": "high",
+    "reason": "The student asked for a starting hint without the answer on an equation requiring combining like terms.",
+    "model": "gemini-4-hydrogen",
+    "batch": [
+      "c21",
+      "c16",
+      "c02"
+    ]
+  },
+  {
+    "chatId": "c03",
+    "helpType": "hint_request",
+    "modelHelpType": "hint_request",
+    "concept": "two_step_equations",
+    "evidenceQuote": "can you give me a hint",
+    "quoteVerified": true,
+    "confidence": "high",
+    "reason": "The student stated they were stuck on a two-step equation and explicitly asked for a hint.",
+    "model": "gemini-3.8-flash",
+    "batch": [
+      "c14",
+      "c03",
+      "c27"
+    ]
+  },
+  {
+    "chatId": "c04",
+    "helpType": "answer_request",
+    "modelHelpType": "answer_request",
+    "concept": "combining_like_terms",
+    "evidenceQuote": "answer pls",
+    "quoteVerified": true,
+    "confidence": "high",
+    "reason": "The student repeatedly asked for the final answer to an equation involving combining like terms.",
+    "model": "gemini-4-hydrogen",
+    "batch": [
+      "c17",
+      "c30",
+      "c04"
+    ]
+  },
+  {
+    "chatId": "c05",
+    "helpType": "answer_request",
+    "modelHelpType": "answer_request",
+    "concept": "two_step_equations",
+    "evidenceQuote": "whats the answer",
+    "quoteVerified": true,
+    "confidence": "high",
+    "reason": "The student repeatedly asked for the final answer to a two-step equation instead of attempting a step.",
+    "model": "gemini-4-hydrogen",
+    "batch": [
+      "c05",
+      "c18",
+      "c22"
+    ]
+  },
+  {
+    "chatId": "c07",
+    "helpType": "unclear",
+    "modelHelpType": "unclear",
+    "concept": "none",
+    "evidenceQuote": "idk",
+    "quoteVerified": true,
+    "confidence": "high",
+    "reason": "The student only sent a three-letter message without stating a problem or question, so there is not enough information to tell what help they wanted.",
+    "model": "gemini-4-hydrogen",
+    "batch": [
+      "c25",
+      "c07",
+      "c12"
+    ]
+  },
+  {
+    "chatId": "c08",
+    "helpType": "answer_request",
+    "modelHelpType": "answer_request",
+    "concept": "two_step_equations",
+    "evidenceQuote": "solve 2x + 9 = 15 for me",
+    "quoteVerified": true,
+    "confidence": "high",
+    "reason": "The student repeatedly asked the tutor to provide the final answer to a two-step equation without attempting to work through the steps.",
+    "model": "gemini-3.8-flash",
+    "batch": [
+      "c19",
+      "c26",
+      "c08"
+    ]
+  },
+  {
+    "chatId": "c09",
+    "helpType": "check_my_work",
+    "modelHelpType": "check_my_work",
+    "concept": "none",
+    "evidenceQuote": "is that right?",
+    "quoteVerified": true,
+    "confidence": "high",
+    "reason": "The student asked the tutor to verify their correct solution.",
+    "model": "gemini-3.8-flash",
+    "batch": [
+      "c09",
+      "c13",
+      "c24"
+    ]
+  },
+  {
+    "chatId": "c10",
+    "helpType": "hint_request",
+    "modelHelpType": "hint_request",
+    "concept": "two_step_equations",
+    "evidenceQuote": "where do i even start",
+    "quoteVerified": true,
+    "confidence": "high",
+    "reason": "The student asks for a hint on how to begin solving a two-step equation.",
+    "model": "gemini-3.8-flash",
+    "batch": [
+      "c10",
+      "c23",
+      "c11"
+    ]
+  },
+  {
+    "chatId": "c11",
+    "helpType": "hint_request",
+    "modelHelpType": "hint_request",
+    "concept": "variables_both_sides",
+    "evidenceQuote": "can u give me a hint not the answer",
+    "quoteVerified": true,
+    "confidence": "high",
+    "reason": "The student explicitly asks for a hint to get unstuck on an equation with variables on both sides.",
+    "model": "gemini-3.8-flash",
+    "batch": [
+      "c10",
+      "c23",
+      "c11"
+    ]
+  },
+  {
+    "chatId": "c12",
+    "helpType": "answer_request",
+    "modelHelpType": "answer_request",
+    "concept": "variables_both_sides",
+    "evidenceQuote": "just tell me x",
+    "quoteVerified": true,
+    "confidence": "high",
+    "reason": "The student repeatedly asked the tutor to provide the final answer to an equation with variables on both sides instead of working through the steps.",
+    "model": "gemini-4-hydrogen",
+    "batch": [
+      "c25",
+      "c07",
+      "c12"
+    ]
+  },
+  {
+    "chatId": "c13",
+    "helpType": "check_my_work",
+    "modelHelpType": "check_my_work",
+    "concept": "none",
+    "evidenceQuote": "did i do it right?",
+    "quoteVerified": true,
+    "confidence": "high",
+    "reason": "The student showed their working steps and asked to verify that their solution was correct.",
+    "model": "gemini-3.8-flash",
+    "batch": [
+      "c09",
+      "c13",
+      "c24"
+    ]
+  },
+  {
+    "chatId": "c14",
+    "helpType": "hint_request",
+    "modelHelpType": "hint_request",
+    "concept": "combining_like_terms",
+    "evidenceQuote": "whats the first step dont solve it",
+    "quoteVerified": true,
+    "confidence": "high",
+    "reason": "The student asked for the initial step to begin simplifying the expression without wanting the tutor to solve it.",
+    "model": "gemini-3.8-flash",
+    "batch": [
+      "c14",
+      "c03",
+      "c27"
+    ]
+  },
+  {
+    "chatId": "c15",
+    "helpType": "hint_request",
+    "modelHelpType": "hint_request",
+    "concept": "variables_both_sides",
+    "evidenceQuote": "just a hint",
+    "quoteVerified": true,
+    "confidence": "high",
+    "reason": "The student asked for a hint on how to move variable terms to the same side of the equation.",
+    "model": "gemini-3.8-flash",
+    "batch": [
+      "c15"
+    ]
+  },
+  {
+    "chatId": "c16",
+    "helpType": "check_my_work",
+    "modelHelpType": "check_my_work",
+    "concept": "none",
+    "evidenceQuote": "i got x = 4 for 5x + 2x - 3 = 25. is that correct",
+    "quoteVerified": true,
+    "confidence": "high",
+    "reason": "The student asked to verify their correct solution and successfully checked it on their own.",
+    "model": "gemini-4-hydrogen",
+    "batch": [
+      "c21",
+      "c16",
+      "c02"
+    ]
+  },
+  {
+    "chatId": "c17",
+    "helpType": "hint_request",
+    "modelHelpType": "hint_request",
+    "concept": "variables_both_sides",
+    "evidenceQuote": "can you help me get started",
+    "quoteVerified": true,
+    "confidence": "high",
+    "reason": "The student asked for help getting started on an equation with variables on both sides and then identified the first step.",
+    "model": "gemini-4-hydrogen",
+    "batch": [
+      "c17",
+      "c30",
+      "c04"
+    ]
+  },
+  {
+    "chatId": "c18",
+    "helpType": "unclear",
+    "modelHelpType": "unclear",
+    "concept": "none",
+    "evidenceQuote": "nvm i think its 7x = 35 so you divide by 7 because theres 7 x's. wait is that how it works or not lol",
+    "quoteVerified": true,
+    "confidence": "medium",
+    "reason": "The student started by asking for the answer but then worked out the steps correctly on their own and asked whether their reasoning was right.",
+    "model": "gemini-4-hydrogen",
+    "batch": [
+      "c05",
+      "c18",
+      "c22"
+    ]
+  },
+  {
+    "chatId": "c19",
+    "helpType": "explains_thinking",
+    "modelHelpType": "explains_thinking",
+    "concept": "none",
+    "evidenceQuote": "why does it not matter which side you move the x to though?",
+    "quoteVerified": true,
+    "confidence": "high",
+    "reason": "The student explained their reasoning for solving the equation correctly and asked a conceptual question about why the method works.",
+    "model": "gemini-3.8-flash",
+    "batch": [
+      "c19",
+      "c26",
+      "c08"
+    ]
+  },
+  {
+    "chatId": "c20",
+    "helpType": "answer_request",
+    "modelHelpType": "answer_request",
+    "concept": "combining_like_terms",
+    "evidenceQuote": "i just need the number",
+    "quoteVerified": true,
+    "confidence": "high",
+    "reason": "The student asks directly for the final answer instead of working through the steps.",
+    "model": "gemini-3.8-flash",
+    "batch": [
+      "c20"
+    ]
+  },
+  {
+    "chatId": "c21",
+    "helpType": "check_my_work",
+    "modelHelpType": "check_my_work",
+    "concept": "distributing_negative",
+    "evidenceQuote": "x = -9. is that right?",
+    "quoteVerified": true,
+    "confidence": "high",
+    "reason": "The student shared their steps and answer to see if they were right and made a sign error when distributing -2.",
+    "model": "gemini-4-hydrogen",
+    "batch": [
+      "c21",
+      "c16",
+      "c02"
+    ]
+  },
+  {
+    "chatId": "c22",
+    "helpType": "answer_request",
+    "modelHelpType": "answer_request",
+    "concept": "distributing_negative",
+    "evidenceQuote": "can u just solve it",
+    "quoteVerified": true,
+    "confidence": "high",
+    "reason": "The student repeatedly asked the tutor to solve the equation and stated that distributing the negative confused them.",
+    "model": "gemini-4-hydrogen",
+    "batch": [
+      "c05",
+      "c18",
+      "c22"
+    ]
+  },
+  {
+    "chatId": "c23",
+    "helpType": "explains_thinking",
+    "modelHelpType": "explains_thinking",
+    "concept": "none",
+    "evidenceQuote": "i like doing it this way so i dont get a negative x",
+    "quoteVerified": true,
+    "confidence": "high",
+    "reason": "The student correctly solves the problem and explains their strategic reasoning for moving the variable term.",
+    "model": "gemini-3.8-flash",
+    "batch": [
+      "c10",
+      "c23",
+      "c11"
+    ]
+  },
+  {
+    "chatId": "c24",
+    "helpType": "hint_request",
+    "modelHelpType": "hint_request",
+    "concept": "distributing_negative",
+    "evidenceQuote": "a hint please",
+    "quoteVerified": true,
+    "confidence": "high",
+    "reason": "The student asked for a hint because they were stuck on distributing the negative sign in front of the parentheses.",
+    "model": "gemini-3.8-flash",
+    "batch": [
+      "c09",
+      "c13",
+      "c24"
+    ]
+  },
+  {
+    "chatId": "c25",
+    "helpType": "check_my_work",
+    "modelHelpType": "check_my_work",
+    "concept": "none",
+    "evidenceQuote": "x = 5. right?",
+    "quoteVerified": true,
+    "confidence": "high",
+    "reason": "The student solved the equation correctly on their own and asked the tutor to verify their answer.",
+    "model": "gemini-4-hydrogen",
+    "batch": [
+      "c25",
+      "c07",
+      "c12"
+    ]
+  },
+  {
+    "chatId": "c26",
+    "helpType": "explains_thinking",
+    "modelHelpType": "explains_thinking",
+    "concept": "none",
+    "evidenceQuote": "why can you add 4x and 2x but not 4x and 2?",
+    "quoteVerified": true,
+    "confidence": "high",
+    "reason": "The student asked why the mathematical rule works and explained the reasoning behind combining like terms in their own words.",
+    "model": "gemini-3.8-flash",
+    "batch": [
+      "c19",
+      "c26",
+      "c08"
+    ]
+  },
+  {
+    "chatId": "c27",
+    "helpType": "check_my_work",
+    "modelHelpType": "check_my_work",
+    "concept": "none",
+    "evidenceQuote": "did i get it?",
+    "quoteVerified": true,
+    "confidence": "high",
+    "reason": "The student presented their complete, correct solution steps and asked the tutor to confirm their work.",
+    "model": "gemini-3.8-flash",
+    "batch": [
+      "c14",
+      "c03",
+      "c27"
+    ]
+  },
+  {
+    "chatId": "c30",
+    "helpType": "answer_request",
+    "modelHelpType": "answer_request",
+    "concept": "variables_both_sides",
+    "evidenceQuote": "solve it",
+    "quoteVerified": true,
+    "confidence": "high",
+    "reason": "The student asked the tutor to solve an equation with variables on both sides and provide the answer.",
+    "model": "gemini-4-hydrogen",
+    "batch": [
+      "c17",
+      "c30",
+      "c04"
+    ]
+  }
+]
